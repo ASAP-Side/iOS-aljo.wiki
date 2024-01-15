@@ -8,7 +8,7 @@
         <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Group Rules</a>
     </li>
     <li>
-        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Github Rules</a>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Github-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C">Github Rules</a>
     </li>
     <li>
         <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Code Convension</a>
