@@ -11,7 +11,7 @@
         <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Github-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C">Github Rules</a>
     </li>
     <li>
-        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Code Convension</a>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C">Code Convension</a>
     </li>
   </ul>
 
