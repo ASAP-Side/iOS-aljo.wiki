@@ -2,7 +2,54 @@
  <a href="www.naver.com">Home</a>
 </h1>
 
-<h2>Meetings</h2>
+## Rules
   <ul>
-    <li><a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1"> Week 1</a></li>
+    <li>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Group Rules</a>
+    </li>
+    <li>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Github Rules</a>
+    </li>
+    <li>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Code Convension</a>
+    </li>
+  </ul>
+
+## Meetings
+### 1️⃣ January
+  <ul>
+    <li>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week1">Week 1</a>
+    </li>
+    <li>
+        <a href="">Week 2</a>
+    </li>
+    <li>
+        <a href="">Week 3</a>
+    </li>
+    <li>
+        <a href="1">Week 4</a>
+    </li>
+    <li>
+        <a href="">Week 5</a>
+    </li>
+  </ul>
+
+### 2️⃣ Fabruary
+  <ul>
+    <li>
+        <a href="">Week 1</a>
+    </li>
+    <li>
+        <a href="">Week 2</a>
+    </li>
+    <li>
+        <a href="">Week 3</a>
+    </li>
+    <li>
+        <a href="">Week 4</a>
+    </li>
+    <li>
+        <a href="">Week 5</a>
+    </li>
   </ul>
