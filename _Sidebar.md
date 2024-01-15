@@ -1,5 +1,5 @@
 <h1>
- <a href="www.naver.com">Home</a>
+ <a href="https://github.com/ASAP-Side/iOS-aljo/wiki">Home</a>
 </h1>
 
 ## Rules
