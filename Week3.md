@@ -15,3 +15,19 @@
     - reference 타입 처럼 활용할 수 있는 장점 (실제, reference 타입을 사용하는 것은 아님)
     - result라는 변수에 반복적으로 할당하는 코드를 삭제할 수 있음
 ---
+## **Day 2 (24.01.23)**
+
+## 회의 개요
+
+- 회의 주제
+    - UserDefaults 타입 구현
+- 회의 안건
+    - KeyValueStorage에 대한 타입 설계
+
+## 회의 내용
+
+### UserDefaults.rx를 사용하지 않은 이유
+
+- UserDefault.rx는 KVO를 활용하여서 데이터를 전달하고 있다.
+- KVO를 동작시키는 것은 불필요한 작업이라고 생각
+- 또한, 추가적인 KeyValueStorage에 대한 의존성이 생길 수 있기 때문에 타입을 설계
