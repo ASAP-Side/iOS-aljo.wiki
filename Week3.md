@@ -25,6 +25,7 @@
     - KeyValueStorage에 대한 타입 설계
 
 ## 회의 내용
+![AJUserDeafults](https://github.com/ASAP-Side/iOS-aljo/assets/85005933/0875e1da-969f-4583-b686-935780f587a4)
 
 ### UserDefaults.rx를 사용하지 않은 이유
 
