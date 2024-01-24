@@ -32,3 +32,18 @@
 - UserDefault.rx는 KVO를 활용하여서 데이터를 전달하고 있다.
 - KVO를 동작시키는 것은 불필요한 작업이라고 생각
 - 또한, 추가적인 KeyValueStorage에 대한 의존성이 생길 수 있기 때문에 타입을 설계
+
+## **Day 3 (24.01.24)**
+
+### Tuist 관련 작업 수행
+
+### 경민
+- Tuist + Xcode Cloud를 활용한 CI 오류 원인 파악
+- Custom Script 생성 및 적용
+
+### 태영
+- Module scaffold Templete 수정
+    - target attribute 삭제
+    - stencil 파일 수정
+- Project app 메서드 수정
+    - targets 배열로 변경
