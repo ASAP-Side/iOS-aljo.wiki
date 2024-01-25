@@ -32,7 +32,7 @@
 - UserDefault.rx는 KVO를 활용하여서 데이터를 전달하고 있다.
 - KVO를 동작시키는 것은 불필요한 작업이라고 생각
 - 또한, 추가적인 KeyValueStorage에 대한 의존성이 생길 수 있기 때문에 타입을 설계
-
+---
 ## **Day 3 (24.01.24)**
 
 ### Tuist 관련 작업 수행
@@ -47,3 +47,23 @@
     - stencil 파일 수정
 - Project app 메서드 수정
     - targets 배열로 변경
+---
+## **Day 4 (24.01.25)**
+## 회의 개요
+
+- 회의 주제
+    - AlarmScheduler 타입 설계
+- 회의 안건
+    - AlarmSchedule을 담당하는 타입 설계
+    - Design System 구현 시기 및 중요 사항 파악
+
+## 회의 내용
+
+- AlarmScheduler를 생성 완료
+  ![AJAlarm](https://github.com/ASAP-Side/iOS-aljo/assets/52390923/adf4f113-1080-4ad4-b935-e98d7821a3c0)
+
+- Design System 내에서 중요한 사항을 파악
+    - Calender View
+    - 다양한 요소가 들어갈 수 있는 통합 List뷰
+    - 라디오 버튼
+    - 공유된 이미지만 받아 올 수 있는 ImagePickerView
