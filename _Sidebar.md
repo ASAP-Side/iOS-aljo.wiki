@@ -28,17 +28,14 @@
         <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week3">Week 3</a>
     </li>
     <li>
-        <a href="1">Week 4</a>
-    </li>
-    <li>
-        <a href="">Week 5</a>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week5">Week 5</a>
     </li>
   </ul>
 
 ### 2️⃣ Fabruary
   <ul>
     <li>
-        <a href="">Week 1</a>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week2-1">Week 1</a>
     </li>
     <li>
         <a href="">Week 2</a>
