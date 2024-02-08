@@ -35,7 +35,7 @@
 ### 2️⃣ Fabruary
   <ul>
     <li>
-        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week2-1">Week 1</a>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week2%E2%80%901">Week 1</a>
     </li>
     <li>
         <a href="">Week 2</a>
