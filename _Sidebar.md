@@ -38,7 +38,7 @@
         <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week2%E2%80%901">Week 1</a>
     </li>
     <li>
-        <a href="">Week 2</a>
+        <a href="https://github.com/ASAP-Side/iOS-aljo/wiki/Week-2%E2%80%902">Week 2</a>
     </li>
     <li>
         <a href="">Week 3</a>
